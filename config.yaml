@@ -1,0 +1,26 @@
+# pomoGo Configuration File
+# Place this file at ~/.config/pomodoro/config.yaml
+
+# Duration of focus sessions (default: 25m)
+focus_duration: 25m
+
+# Duration of short breaks (default: 5m)
+short_break_duration: 5m
+
+# Duration of long breaks (default: 15m)
+long_break_duration: 15m
+
+# Number of focus sessions before a long break (default: 4)
+long_break_interval: 4
+
+# Automatically start the next session when one completes (default: false)
+auto_start_next: false
+
+# Timer tick interval (default: 1s)
+tick_interval: 1s
+
+# Enable sound notifications (default: false)
+sound_enabled: false
+
+# Path to sound file for notifications (optional)
+# sound_file: /path/to/sound.wav
